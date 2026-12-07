@@ -1,23 +1,171 @@
 
-/* SquadUp - Design */
+/* SquadUp Gaming Design */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
 
 body {
     font-family: Arial, sans-serif;
-    background-color: #111827;
+    background: #0b1020;
     color: white;
-    margin: 0;
-    padding: 0;
-    text-align: center;
 }
 
-h1 {
+/* Navigation */
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 8%;
+    background: #11182b;
+}
+
+.logo {
+    font-size: 30px;
+    font-weight: bold;
+    color: white;
+}
+
+.logo span {
     color: #38bdf8;
-    font-size: 45px;
-    margin-top: 100px;
 }
 
-p {
-    font-size: 20px;
+nav a {
     color: #d1d5db;
+    text-decoration: none;
+    margin: 0 15px;
 }
 
+nav a:hover {
+    color: #38bdf8;
+}
+
+.nav-button {
+    background: #2563eb;
+    color: white;
+    padding: 12px 20px;
+    border-radius: 8px;
+    text-decoration: none;
+}
+
+/* Main section */
+
+.hero {
+    text-align: center;
+    padding: 120px 20px;
+}
+
+.small-title {
+    color: #38bdf8;
+    letter-spacing: 4px;
+    margin-bottom: 20px;
+}
+
+.hero h1 {
+    font-size: 55px;
+    margin-bottom: 25px;
+}
+
+.hero h1 span {
+    color: #38bdf8;
+}
+
+.description {
+    color: #aab4c8;
+    font-size: 18px;
+    line-height: 1.7;
+    margin-bottom: 35px;
+}
+
+.main-button {
+    display: inline-block;
+    background: #2563eb;
+    color: white;
+    padding: 16px 30px;
+    border-radius: 10px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.main-button:hover,
+.nav-button:hover {
+    background: #38bdf8;
+}
+
+/* Features */
+
+.features {
+    text-align: center;
+    padding: 70px 8%;
+    background: #11182b;
+}
+
+.features h2,
+.players h2 {
+    font-size: 32px;
+    margin-bottom: 35px;
+}
+
+.feature-container {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.feature-card {
+    background: #1c2740;
+    padding: 30px;
+    border-radius: 12px;
+    width: 260px;
+}
+
+.feature-card h3 {
+    margin-bottom: 15px;
+    color: #38bdf8;
+}
+
+.feature-card p {
+    color: #cbd5e1;
+    line-height: 1.6;
+}
+
+/* Players section */
+
+.players {
+    text-align: center;
+    padding: 80px 20px;
+}
+
+.players p {
+    color: #aab4c8;
+}
+
+/* Footer */
+
+footer {
+    background: #11182b;
+    text-align: center;
+    padding: 25px;
+    color: #8995aa;
+}
+
+/* Mobile */
+
+@media (max-width: 700px) {
+    header {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .hero h1 {
+        font-size: 38px;
+    }
+
+    nav a {
+        margin: 0 7px;
+    }
+}
