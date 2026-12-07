@@ -169,3 +169,52 @@ footer {
         margin: 0 7px;
     }
 }
+
+/* Player profiles */
+
+.player-container {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+    margin-top: 40px;
+}
+
+.player-card {
+    background: #1c2740;
+    border: 1px solid #334466;
+    border-radius: 15px;
+    padding: 30px;
+    width: 260px;
+    transition: 0.3s;
+}
+
+.player-card:hover {
+    transform: translateY(-8px);
+    border-color: #38bdf8;
+}
+
+.player-card h3 {
+    color: #38bdf8;
+    font-size: 24px;
+    margin-bottom: 20px;
+}
+
+.player-card p {
+    color: #cbd5e1;
+    margin-bottom: 15px;
+}
+
+.player-card button {
+    background: #2563eb;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+.player-card button:hover {
+    background: #38bdf8;
+}
