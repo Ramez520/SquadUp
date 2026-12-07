@@ -1,19 +1,21 @@
 // SquadUp - JavaScript
 
-console.log("Welcome to SquadUp!");
+document.addEventListener("DOMContentLoaded", function () {
 
-document.addEventListener("DOMContentLoaded", function () {
-    console.log("SquadUp is ready!");
-});
-// Search for players
-document.addEventListener("DOMContentLoaded", function () {
     const searchInput = document.getElementById("searchInput");
     const playerCards = document.querySelectorAll(".player-card");
 
+    if (!searchInput) {
+        console.log("Search box not found!");
+        return;
+    }
+
     searchInput.addEventListener("input", function () {
-        const searchText = searchInput.value.toLowerCase();
+
+        const searchText = searchInput.value.toLowerCase().trim();
 
         playerCards.forEach(function (card) {
+
             const playerInfo = card.textContent.toLowerCase();
 
             if (playerInfo.includes(searchText)) {
@@ -21,6 +23,9 @@ document.addEventListener("DOMContentLoaded", function () {
             } else {
                 card.style.display = "none";
             }
+
         });
+
     });
+
 });
